@@ -61,7 +61,7 @@
   "devDependencies": {
     "@babel/core": "7.29.16",
     "@babel/preset-env": "7.29.17",
-    "@babel/preset-typescript": "7.29.7",
+    "@babel/preset-typescript": "7.29.17",
     "@react-native/codegen": "0.88.1",
     "@types/jest": "30.0.0",
     "@types/node": "22.20.7",
